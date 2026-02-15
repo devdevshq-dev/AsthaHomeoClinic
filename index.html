@@ -52,4 +52,99 @@
         .hero p { font-size: 1.2rem; margin-bottom: 20px; }
 
         .btn {
-            background-
+            background-color: var(--secondary);
+            color: var(--dark);
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover { background-color: white; }
+
+        .container { padding: 50px 5%; }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            border-top: 4px solid var(--primary);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .quote {
+            background: #e9ecef;
+            padding: 30px;
+            text-align: center;
+            font-style: italic;
+            border-radius: 10px;
+            margin: 40px 0;
+        }
+
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 40px 5%;
+            text-align: center;
+        }
+
+        .contact-info { margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Astha Homeo Clinic</div>
+        <nav>
+            <strong>Call: +91 XXXXX XXXXX</strong>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Healing Naturally, Living Better</h1>
+        <p>Gentle and permanent relief through Classical Homeopathy.</p>
+        <a href="#contact" class="btn">Book an Appointment</a>
+    </section>
+
+    <div class="container">
+        <h2 style="text-align:center; color: var(--primary);">Our Specialized Services</h2>
+        <div class="services">
+            <div class="card">
+                <h3>Chronic Care</h3>
+                <p>Effective management for long-term ailments like Asthma, Arthritis, and Gastritis.</p>
+            </div>
+            <div class="card">
+                <h3>Skin & Hair</h3>
+                <p>Holistic treatment for Psoriasis, Eczema, Acne, and Hair Fall from the root cause.</p>
+            </div>
+            <div class="card">
+                <h3>Pediatrics</h3>
+                <p>Safe, sweet, and side-effect-free doses specifically for children’s immunity.</p>
+            </div>
+        </div>
+
+        <div class="quote">
+            <p>"The highest ideal of therapy is to restore health rapidly, gently, and permanently."</p>
+            <small>— Dr. Samuel Hahnemann (Founder of Homeopathy)</small>
+        </div>
+    </div>
+
+    <footer id="contact">
+        <div class="contact-info">
+            <h3>Visit Us</h3>
+            <p>123 Wellness Street, Near Central Park, Your City</p>
+            <p><strong>Hours:</strong> Mon - Sat: 10:00 AM - 8:00 PM</p>
+        </div>
+        <p>&copy; 2026 Astha Homeo Clinic. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
